@@ -1,5 +1,3 @@
-Welcome to the SqlPojoMemoDB wiki!
-
 This database is actually a fake, because it supports only a subset of features of a fully functional SQL database. However, the SQL features already supported make the SqlPojoMemoDB feel like a real memory database which is extremely handy for unit testing. It has been development to mock an real database most easily in automated unit tests. 
 
 Please have a look on the [list of supported features](Supported Features) and the [steps to setup the SqlPojoMemoDB](Preparation Steps).
