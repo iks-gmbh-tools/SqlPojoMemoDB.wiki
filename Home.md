@@ -2,7 +2,7 @@ Welcome to the SqlPojoMemoDB wiki!
 
 This database is actually a fake, because it supports only a fraction of a fully functional SQL database. However, the SQL features already supported make this fake db feel like a real one and can be extremely handy in your unit tests. It has been development to mock an real database most easily in unit tests. 
 
-Please have a look on the list of supported feature.
+Please have a look on the [list of supported features](Supported Features).
 
 It is based on pure Java and has only the following dependencies:
 
