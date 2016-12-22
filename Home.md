@@ -19,33 +19,29 @@ It is based on pure Java and has only the following dependencies:
         <version>3.4</version>
     </dependency>
 
-`<dependency>`
-`    <groupId>joda-time</groupId>`
-`    <artifactId>joda-time</artifactId>`
-`    <version>2.9.4</version>`
-`</dependency>`
+    <dependency>
+        <groupId>joda-time</groupId>
+        <artifactId>joda-time</artifactId>
+        <version>2.9.4</version>
+    </dependency>
 
 
 All you need is to apply it is to have the SqlPojoMemoDB jar file and its dependencies on your classpath and then just call
 
-'
-SqlPojoMemoDB.execute(createStatementSql);
-SqlPojoMemoDB.execute(insertStatementSql);
-SelectionTable result = SqlPojoMemoDB.execute(selectStatementSql);
-'
+    SqlPojoMemoDB.execute(createStatementSql);
+    SqlPojoMemoDB.execute(insertStatementSql);
+    SelectionTable result = SqlPojoMemoDB.execute(selectStatementSql);
 
 Alternatively, you can use the SqlPojoMemoDB the following way:
 
-'
-Connection javaSqlConnection = SqlPojoMemoDB.getConnection();
-PreparedStatement javaSqlPreparedStatement = javaSqlConnection.prepareStatement(sql);
-javaSqlPreparedStatement.setString(name);
-javaSqlPreparedStatement.setDate(birthday);
-javaSqlPreparedStatement.setInt(age);
-ResultSet javaSqlResultSet = javaSqlPreparedStatement.executeQuery();
-while (javaSqlResultSet.next() {
-    // do something
-}
-'
+    Connection javaSqlConnection = SqlPojoMemoDB.getConnection();
+    PreparedStatement javaSqlPreparedStatement = javaSqlConnection.prepareStatement(sql);
+    javaSqlPreparedStatement.setString(name);
+    javaSqlPreparedStatement.setDate(birthday);
+    javaSqlPreparedStatement.setInt(age);
+    ResultSet javaSqlResultSet = javaSqlPreparedStatement.executeQuery();
+    while (javaSqlResultSet.next() {
+        // do something
+    }
 
 Please note, that after the JVM in which the SqlPojoMemoDB is running has been shut down, all data stored in it is lost, because this is a memory DB optimized for fast execution in unit tests.
