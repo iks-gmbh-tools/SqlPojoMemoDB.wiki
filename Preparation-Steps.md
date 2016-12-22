@@ -5,12 +5,9 @@
 2. Add the following dependencies to your pom file
 
     <dependency>
-        <groupId>com.iksgmbh</groupId>
-        <artifactId>sql-pojo-memo-db</artifactId>
-        <version>0.0.3</version>
-        <type>jar</type>
-        <scope>system</scope>
-        <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.3.jar</systemPath>
+        <groupId>commons-collections</groupId>
+        <artifactId>commons-collections</artifactId>
+        <version>3.2.1</version>
     </dependency>
 
     <dependency>
