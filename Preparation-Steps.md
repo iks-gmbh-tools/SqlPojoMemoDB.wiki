@@ -4,8 +4,6 @@
 
 2. Add the following dependencies to your pom file
 
-`
-
 
     <dependency>
         <groupId>com.iksgmbh</groupId>
@@ -33,4 +31,4 @@
         <artifactId>joda-time</artifactId>
         <version>2.9.4</version>
     </dependency>
-`
+
