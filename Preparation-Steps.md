@@ -9,7 +9,6 @@
         <artifactId>commons-collections</artifactId>
         <version>3.2.1</version>
     </dependency>
-
     <dependency>
         <groupId>commons-collections</groupId>
         <artifactId>commons-collections</artifactId>
