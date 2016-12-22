@@ -7,7 +7,7 @@ Please have a look on the [list of supported features](Supported Features).
 It is based on pure Java and has only the following dependencies:
 
 
-`<dependency>`
+`<dependency>
 	<groupId>commons-collections</groupId>
 	<artifactId>commons-collections</artifactId>
 	<version>3.2.1</version>
@@ -24,7 +24,8 @@ It is based on pure Java and has only the following dependencies:
     <artifactId>joda-time</artifactId>
     <version>2.9.4</version>
 </dependency>
-'
+`
+
 All you need is to apply it is to have the SqlPojoMemoDB jar file and its dependencies on your classpath and then just call
 
 '
