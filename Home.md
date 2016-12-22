@@ -11,7 +11,7 @@ It is based on pure Java and has only the following dependencies:
         <groupId>commons-collections</groupId>
         <artifactId>commons-collections</artifactId>
         <version>3.2.1</version>
-    </dependency>`
+    </dependency>
 
     <dependency>
         <groupId>org.apache.commons</groupId>
