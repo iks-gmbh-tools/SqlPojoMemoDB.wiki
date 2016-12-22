@@ -8,17 +8,17 @@ It is based on pure Java and has only the following dependencies:
 
 
     <dependency>
-        <groupId>commons-collections</groupId>`
-	<artifactId>commons-collections</artifactId>`
-	<version>3.2.1</version>`
+        <groupId>commons-collections</groupId>
+        <artifactId>commons-collections</artifactId>
+        <version>3.2.1</version>
     </dependency>`
 
-`<dependency>`
-`    <groupId>org.apache.commons</groupId>`
-`    <artifactId>commons-lang3</artifactId>`
-`    <version>3.4</version>`
-`</dependency>`
-` `
+    <dependency>
+        <groupId>org.apache.commons</groupId>
+        <artifactId>commons-lang3</artifactId>
+        <version>3.4</version>
+    </dependency>
+
 `<dependency>`
 `    <groupId>joda-time</groupId>`
 `    <artifactId>joda-time</artifactId>`
