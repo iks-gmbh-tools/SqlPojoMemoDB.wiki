@@ -4,6 +4,17 @@
 
 2. Add the following dependencies to your pom file
 
+`
+
+
+    <dependency>
+        <groupId>com.iksgmbh</groupId>
+        <artifactId>sql-pojo-memo-db</artifactId>
+        <version>0.0.3</version>
+        <type>jar</type>
+        <scope>system</scope>
+        <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.3.jar</systemPath>
+    </dependency>
 
     <dependency>
         <groupId>commons-collections</groupId>
@@ -22,4 +33,4 @@
         <artifactId>joda-time</artifactId>
         <version>2.9.4</version>
     </dependency>
-
+`
