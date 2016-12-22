@@ -33,3 +33,5 @@
         <version>2.9.4</version>
     </dependency>
 `
+
+Now start using the SqlPojoMemoDb class in your code.
