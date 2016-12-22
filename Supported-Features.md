@@ -1,4 +1,4 @@
-**Currently supported features are**
+**Currently supported SqlPojoMemoDB features are**
 
 - creating and deleting tables,
 - inserting, updating, deleting rows of data in a table
@@ -24,7 +24,7 @@
 - Default Column values
 
 
-**Not yet supported but candidate features are **
+**Not yet supported but candidate SqlPojoMemoDB features are **
 
 - groupBy
 - joining of tables other than INNER JOIN and joining with comparators in join condition other than "="
@@ -36,7 +36,7 @@
 - subselects
 - WITH clauses
 
-**Presumably never supported features are**
+**Presumably never supported SqlPojoMemoDB features are**
 - Multi-threaded access to the data in the db
 - Indexes
 - Query Optimizer
