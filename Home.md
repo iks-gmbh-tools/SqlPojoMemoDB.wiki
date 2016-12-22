@@ -26,7 +26,7 @@ It is based on pure Java and has only the following dependencies:
     </dependency>
 
 
-All you need is to apply it is to have the SqlPojoMemoDB jar file and its dependencies on your classpath and then just call
+All you need to apply it is to have the SqlPojoMemoDB jar file and its dependencies on your classpath and then just call
 
     SqlPojoMemoDB.execute(createStatementSql);
     SqlPojoMemoDB.execute(insertStatementSql);
