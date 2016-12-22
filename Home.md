@@ -7,17 +7,11 @@ Please have a look on the [list of supported features](Supported Features).
 It is based on pure Java and has only the following dependencies:
 
 
-`<dependency>`
-
-`	<groupId>commons-collections</groupId>`
-
-`	<artifactId>commons-collections</artifactId>`
-
-`	<version>3.2.1</version>`
-
-`</dependency>`
-
-` `
+    <dependency>
+        <groupId>commons-collections</groupId>`
+	<artifactId>commons-collections</artifactId>`
+	<version>3.2.1</version>`
+    </dependency>`
 
 `<dependency>`
 `    <groupId>org.apache.commons</groupId>`
