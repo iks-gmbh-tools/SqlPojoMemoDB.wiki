@@ -1,13 +1,13 @@
 The SqlPojoMemoDb can be configued by the following properties (default values in parantheses):
 
-REPLACE_EMPTY_STRING_BY_NULL (true)
+**REPLACE_EMPTY_STRING_BY_NULL** (true)
 In a ORACLE database saving an empty String ("") results into an null values. To avoid this behaviour set this property to false.
 
 
-USE_ORACLE_DUAL_TABLE (true)
+**USE_ORACLE_DUAL_TABLE** (true)
 In ORACLE databases (and others) the DUAL table is a special one-row, one-column table present by default. It is suitable for use in selecting a pseudo column, e.g. 'select SEQUENCE.nextval from dual'. To avoid the use of this table set this property to false.
 
-SUPPORT_MYSQL (true)
+**SUPPORT_MYSQL** (true)
 MySql comes with a number of specific data types. If you do not want to support the following MySql specific data types, set this property to false:
 
 INTEGER, INT, SMALLINT, TINYINT, MEDIUMINT, BIGINT
