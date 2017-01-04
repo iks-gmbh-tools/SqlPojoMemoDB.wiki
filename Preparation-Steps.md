@@ -1,8 +1,8 @@
 **Preparation Steps**
 
-1. Put the SqlPojoMemoDB jar file in your maven project folder (e.g. in a  lib subdirectory).
+**1.** Put the SqlPojoMemoDB jar file in your maven project folder (e.g. in a  lib subdirectory).
 
-2. Add the following dependencies to your pom file
+**2.** Add the following dependencies to your pom file
 
 `
     
@@ -34,7 +34,7 @@
     </dependency>
 `
 
-3. Optionally, if you like to change the default values of the [SqlPojoMemoDb Properties], set your own property values.
+**3.** Optionally, if you like to change the default values of the [SqlPojoMemoDb Properties], set your own property values.
 
 **
 
