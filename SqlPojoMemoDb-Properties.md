@@ -11,8 +11,11 @@ SUPPORT_MYSQL (true)
 MySql comes with a number of specific data types. If you do not want to support the following MySql specific data types, set this property to false:
 
 INTEGER, INT, SMALLINT, TINYINT, MEDIUMINT, BIGINT
+
 DECIMAL, NUMERIC, FLOAT, DOUBLE
+
 TEXT, TINYTEXT, MEDIUMTEXT, LONGTEXT
+
 BIT
 
 To change any property, create a file called 'SqlPojoMemoDb.properties' containing the corresponding properties and their values and put it in the project root next to the pom file that defines a dependency to the SqlPojoMemoDb jar file.
