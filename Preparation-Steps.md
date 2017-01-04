@@ -40,4 +40,4 @@ Now start using the SqlPojoMemoDb class in your code, e.g.
     Connection javaSqlConnection = JdSqlPojoMemoDb.getConnection();
 `
 
-For the full method list see [[SqlPojoMemoDB]-[API https://github.com/iks-github/SqlPojoMemoDB/blob/master/SqlPojoMemoDB.html].
+For the full method list see [[SqlPojoMemoDB -API]|[https://github.com/iks-github/SqlPojoMemoDB/blob/master/SqlPojoMemoDB.html].
