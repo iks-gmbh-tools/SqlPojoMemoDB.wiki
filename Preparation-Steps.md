@@ -34,9 +34,9 @@
     </dependency>
 `
 
-**3.** Optionally, if you like to change the default values of the [SqlPojoMemoDb Properties], set your own property values.
+**3.** Optionally, if you like to change the default values of the [SqlPojoMemoDb Properties](SqlPojoMemoDb Properties), set your own property values.
 
-**
+***
 
 Now start using the SqlPojoMemoDb class in your code, e.g.
 
