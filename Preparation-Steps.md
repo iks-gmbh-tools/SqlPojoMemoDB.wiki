@@ -6,12 +6,19 @@
 
 
 `<dependency>`
-   `   <groupId>com.iksgmbh</groupId>`
-   <artifactId>sql-pojo-memo-db</artifactId>
-   <version>0.0.4</version>
-   <type>jar</type>
-   <scope>system</scope>
-   <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>
+
+   `<groupId>com.iksgmbh</groupId>`
+
+   `<artifactId>sql-pojo-memo-db</artifactId>`
+
+   `<version>0.0.4</version>`
+
+   `<type>jar</type>`
+
+   `<scope>system</scope>`
+
+   `<systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>`
+
 `</dependency>`
 
 
