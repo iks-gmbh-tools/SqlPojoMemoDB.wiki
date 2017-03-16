@@ -5,7 +5,7 @@ SqlPojoMemoDB represents a extremely lightweight (but uncomplete) SQL implementa
 
 Please have a look on the list of [[Supported Features]] and the [[Preparation Steps]] to setup the SqlPojoMemoDB.
  
-Having the SqlPojoMemoDB jar file and its dependencies on your classpath just call
+Having the SqlPojoMemoDB jar file on your classpath just call
 
     SqlPojoMemoDB.execute(createStatementSql);
     SqlPojoMemoDB.execute(insertStatementSql);
