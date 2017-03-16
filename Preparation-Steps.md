@@ -5,7 +5,9 @@
 **2.** Add the following dependencies to your pom file
 
 
-`   <dependency>
+`  
+    
+   <dependency>
         <groupId>com.iksgmbh</groupId>
         <artifactId>sql-pojo-memo-db</artifactId>
         <version>0.0.4</version>
@@ -13,6 +15,7 @@
         <scope>system</scope>
         <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>
     </dependency>
+
 `
 
 
