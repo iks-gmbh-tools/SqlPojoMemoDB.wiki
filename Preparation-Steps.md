@@ -4,17 +4,16 @@
 
 **2.** Add the following dependencies to your pom file
 
-
-
-   <dependency>
-        <groupId>com.iksgmbh</groupId>
-        <artifactId>sql-pojo-memo-db</artifactId>
-        <version>0.0.4</version>
-        <type>jar</type>
-        <scope>system</scope>
-        <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>
-    </dependency>
-
+`
+<dependency>
+   <groupId>com.iksgmbh</groupId>
+   <artifactId>sql-pojo-memo-db</artifactId>
+   <version>0.0.4</version>
+   <type>jar</type>
+   <scope>system</scope>
+   <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>
+</dependency>
+`
 
 
 **3.** Optionally, if you like to change the default values of the [SqlPojoMemoDb Properties](SqlPojoMemoDb Properties), set your own property values.
