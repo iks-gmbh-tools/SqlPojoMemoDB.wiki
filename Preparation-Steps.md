@@ -6,7 +6,8 @@
 
 
 `<dependency>`
-   <groupId>com.iksgmbh</groupId>
+
+   `<groupId>com.iksgmbh</groupId>`
    <artifactId>sql-pojo-memo-db</artifactId>
    <version>0.0.4</version>
    <type>jar</type>
