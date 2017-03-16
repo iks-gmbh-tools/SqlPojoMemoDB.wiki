@@ -2,7 +2,7 @@
 
 **1.** Put the SqlPojoMemoDB jar file in your maven project folder (e.g. in a  lib subdirectory).
 
-**2.** Add the following dependencies to your pom file
+**2.** Add the following dependency to your pom file
 
 
     <dependency>
