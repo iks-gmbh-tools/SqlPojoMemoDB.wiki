@@ -8,10 +8,10 @@
     <dependency>
        <groupId>com.iksgmbh</groupId>
        <artifactId>sql-pojo-memo-db</artifactId>
-       <version>0.0.4</version>
+       <version>0.0.5</version>
        <type>jar</type>
        <scope>system</scope>
-       <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.4.jar</systemPath>
+       <systemPath>${project.basedir}/lib/sql-pojo-memo-db-0.0.5.jar</systemPath>
     </dependency>
 
 
